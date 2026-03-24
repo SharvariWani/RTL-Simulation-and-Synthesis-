@@ -1,0 +1,7 @@
+module single_port_sram_tb;
+	reg [7:0] data;
+	reg [4:0] addr;
+	reg wen,clk,cs,oen;
+	wire [7:0] q;
+	
+	sram dut (clk,cs,write_en,out_en,address,din,dout);
